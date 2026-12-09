@@ -1,0 +1,14 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Account Access",
+  robots: { index: false, follow: false },
+};
+
+export default function AuthNoIndexLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return children;
+}

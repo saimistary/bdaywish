@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="av" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4C9D8"/>
+      <stop offset="55%" stop-color="#FFF9F2"/>
+      <stop offset="100%" stop-color="#DCD5F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="url(#av)"/>
+  <circle cx="160" cy="160" r="144" stroke="#D6B779" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Minimal editorial portrait silhouette -->
+  <circle cx="160" cy="126" r="46" fill="#E8C2B8"/>
+  <path d="M112 126C112 94 134 74 160 74C186 74 208 94 208 126C202 108 184 98 160 98C136 98 118 108 112 126Z" fill="#3D313B"/>
+  <path d="M84 268C94 214 124 190 160 190C196 190 226 214 236 268" fill="#F4C9D8" stroke="#D6B779" stroke-width="2"/>
+  <path d="M238 78L242 88L252 92L242 96L238 106L234 96L224 92L234 88L238 78Z" fill="#D6B779"/>
+</svg>

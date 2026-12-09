@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9F2"/>
+      <stop offset="50%" stop-color="#FCE7EE"/>
+      <stop offset="100%" stop-color="#EAE3FA"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.25" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#F4C9D8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F4C9D8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.8" cy="0.65" r="0.5">
+      <stop offset="0%" stop-color="#D6B779" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D6B779" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <rect width="1200" height="520" fill="url(#glow1)"/>
+  <rect width="1200" height="520" fill="url(#glow2)"/>
+  <!-- Botanical arcs -->
+  <path d="M-40 420C180 340 420 460 680 360C920 270 1080 330 1260 240" stroke="#D6B779" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M-20 460C220 380 490 490 740 390C960 305 1100 370 1240 290" stroke="#F4C9D8" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Soft floating petals -->
+  <g opacity="0.7">
+    <path d="M180 120C205 135 215 162 195 182C175 162 165 135 180 120Z" fill="#F4C9D8"/>
+    <path d="M980 110C1010 122 1022 154 998 176C976 154 965 122 980 110Z" fill="#DCD5F2"/>
+    <path d="M840 330C865 342 872 372 850 390C830 370 822 342 840 330Z" fill="#F4C9D8"/>
+    <path d="M310 310C330 322 338 350 318 366C298 348 292 322 310 310Z" fill="#DCD5F2"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M260 150L264 162L276 166L264 170L260 182L256 170L244 166L256 162L260 150Z" fill="#D6B779"/>
+  <path d="M910 210L915 224L929 229L915 234L910 248L905 234L891 229L905 224L910 210Z" fill="#D6B779"/>
+  <path d="M600 92L603 101L612 104L603 107L600 116L597 107L588 104L597 101L600 92Z" fill="#D6B779" opacity="0.8"/>
+</svg>

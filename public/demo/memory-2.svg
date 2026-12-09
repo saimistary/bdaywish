@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" fill="none">
+  <rect width="640" height="760" rx="24" fill="#F6F2FB"/>
+  <rect x="20" y="20" width="600" height="720" rx="18" fill="#FFF9F2" stroke="#DCD5F2" stroke-width="1.5"/>
+  <!-- Botanical bouquet illustration -->
+  <path d="M320 620V340" stroke="#7E8D76" stroke-width="4" stroke-linecap="round"/>
+  <path d="M320 490C275 460 250 410 265 375C295 390 315 430 320 490Z" fill="#B5C4AD"/>
+  <path d="M320 450C365 420 390 370 375 335C345 350 325 390 320 450Z" fill="#B5C4AD"/>
+  <circle cx="320" cy="275" r="68" fill="#F4C9D8"/>
+  <circle cx="262" cy="312" r="46" fill="#DCD5F2"/>
+  <circle cx="378" cy="312" r="46" fill="#FADCE6"/>
+  <circle cx="320" cy="275" r="24" fill="#D6B779"/>
+  <path d="M180 160L185 174L199 179L185 184L180 198L175 184L161 179L175 174L180 160Z" fill="#D6B779"/>
+  <path d="M465 185L469 196L480 200L469 204L465 215L461 204L450 200L461 196L465 185Z" fill="#D6B779"/>
+  <text x="56" y="695" fill="#29252B" font-family="Georgia, serif" font-size="22" opacity="0.8">Sunday Brunch &amp; Peonies</text>
+</svg>
